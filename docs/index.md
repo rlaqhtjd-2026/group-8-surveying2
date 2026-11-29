@@ -437,250 +437,86 @@ Bias가 양수이면 주변 수역이 채수지점보다 평균적으로 높은 
 
 ### 6.3 세부목적 2 · 현재 채수지점의 공간적 대표 범위 산출
 
-<table class="report-table" id="table-negative-pixels">
-  <caption>
-    표 5. 날짜별 음수 추정 픽셀 수와 음수 제외 분석 픽셀 수
-  </caption>
+#### 6.3.1 분석 대상 날짜의 선정
+
+2026년 5~9월 영상 중 분석에 선정된 영상은 9개 날짜였다(표 5). 5월 13일은 유효 수면 픽셀의 73.13%와 현재 채수지점 기준 픽셀(−167.932 mg/m³)이 음수로 추정되어, 5.2의 기준에 따라 세부목적 2·3의 분석에서 제외하였다. 나머지 8개 날짜의 음수 추정 픽셀 비율은 0.72~8.40%였으며, 음수 추정 픽셀을 결측 처리한 후의 유효 수면 면적은 10.721~13.106 km²였다.
+
+8개 날짜에 대해 기준 픽셀과 이를 포함한 3×3 수역 픽셀 중앙값의 차이를 비교한 결과, 6개 날짜(5월 8일, 5월 15일, 6월 12일, 8월 1일, 8월 6일, 9월 30일)는 차이가 0.00~4.57 mg/m³로 국지적 일관성 기준(±5 mg/m³)을 충족하였다. 반면 5월 18일과 9월 12일은 차이가 각각 −18.69 mg/m³, +19.46 mg/m³로 기준을 초과하였다. 또한 5월 18일 기준 픽셀의 NDCI(−0.096)는 회귀식 구축자료의 NDCI 범위(−0.079~0.222)를 벗어났다. 이에 따라 이하에서는 국지적 일관성을 충족한 6개 날짜의 결과를 중심으로 제시하고, 두 날짜를 포함한 8개 날짜의 결과를 함께 제시하였다(5.6).
+
+<div class="report-table-wrap">
+<table class="report-table" id="table-date-selection">
+  <caption>표 5. 날짜별 음수 추정 픽셀, 유효 수면 면적 및 기준 픽셀의 국지적 일관성</caption>
   <thead>
     <tr>
       <th scope="col">촬영 날짜</th>
       <th scope="col">전체 픽셀 수</th>
-      <th scope="col">음수 픽셀 수</th>
-      <th scope="col">음수 픽셀 비율 (%)</th>
-      <th scope="col">음수 제외 분석 픽셀 수</th>
+      <th scope="col">음수 픽셀<br>비율 (%)</th>
+      <th scope="col">유효 수면<br>면적 (km²)</th>
+      <th scope="col">기준 픽셀<br>Chl-a (mg/m³)</th>
+      <th scope="col">3×3 수역 픽셀<br>중앙값 (mg/m³)</th>
+      <th scope="col">차이<br><span style="white-space:nowrap">(mg/m³)</span></th>
+      <th scope="col">국지적<br>일관성</th>
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>2026-05-08</td>
-      <td>28,413</td>
-      <td>204</td>
-      <td>0.72</td>
-      <td>28,209</td>
-    </tr>
-    <tr>
-      <td>2026-05-13</td>
-      <td>31,235</td>
-      <td>22,841</td>
-      <td>73.13</td>
-      <td>8,394</td>
-    </tr>
-    <tr>
-      <td>2026-05-15</td>
-      <td>28,672</td>
-      <td>1,892</td>
-      <td>6.60</td>
-      <td>26,780</td>
-    </tr>
-    <tr>
-      <td>2026-05-18</td>
-      <td>31,257</td>
-      <td>2,626</td>
-      <td>8.40</td>
-      <td>28,631</td>
-    </tr>
-    <tr>
-      <td>2026-06-12</td>
-      <td>33,102</td>
-      <td>363</td>
-      <td>1.10</td>
-      <td>32,739</td>
-    </tr>
-    <tr>
-      <td>2026-08-01</td>
-      <td>32,088</td>
-      <td>769</td>
-      <td>2.40</td>
-      <td>31,319</td>
-    </tr>
-    <tr>
-      <td>2026-08-06</td>
-      <td>28,853</td>
-      <td>1,149</td>
-      <td>3.98</td>
-      <td>27,704</td>
-    </tr>
-    <tr>
-      <td>2026-09-12</td>
-      <td>32,247</td>
-      <td>1,377</td>
-      <td>4.27</td>
-      <td>30,870</td>
-    </tr>
-    <tr>
-      <td>2026-09-30</td>
-      <td>33,427</td>
-      <td>986</td>
-      <td>2.95</td>
-      <td>32,441</td>
-    </tr>
+    <tr><td style="white-space:nowrap">2026-05-08</td><td>28,413</td><td>0.72</td><td>11.293</td><td>17.66</td><td>18.33</td><td>−0.67</td><td>충족</td></tr>
+    <tr><td style="white-space:nowrap">2026-05-13</td><td>31,235</td><td>73.13</td><td>—</td><td>−167.93</td><td>—</td><td>—</td><td>— (제외)</td></tr>
+    <tr><td style="white-space:nowrap">2026-05-15</td><td>28,672</td><td>6.60</td><td>10.721</td><td>20.44</td><td>20.44</td><td>0.00</td><td>충족</td></tr>
+    <tr style="background:#f4f4f4"><td style="white-space:nowrap">2026-05-18</td><td>31,257</td><td>8.40</td><td>11.462</td><td>5.27</td><td>23.96</td><td><strong>−18.69</strong></td><td><strong>미충족</strong></td></tr>
+    <tr><td style="white-space:nowrap">2026-06-12</td><td>33,102</td><td>1.10</td><td>13.106</td><td>45.37</td><td>40.80</td><td>+4.57</td><td>충족</td></tr>
+    <tr><td style="white-space:nowrap">2026-08-01</td><td>32,088</td><td>2.40</td><td>12.538</td><td>34.97</td><td>37.74</td><td>−2.76</td><td>충족</td></tr>
+    <tr><td style="white-space:nowrap">2026-08-06</td><td>28,853</td><td>3.98</td><td>11.091</td><td>42.79</td><td>41.13</td><td>+1.66</td><td>충족</td></tr>
+    <tr style="background:#f4f4f4"><td style="white-space:nowrap">2026-09-12</td><td>32,247</td><td>4.27</td><td>12.358</td><td>54.62</td><td>35.15</td><td><strong>+19.46</strong></td><td><strong>미충족</strong></td></tr>
+    <tr><td style="white-space:nowrap">2026-09-30</td><td>33,427</td><td>2.95</td><td>12.987</td><td>51.56</td><td>52.22</td><td>−0.66</td><td>충족</td></tr>
   </tbody>
 </table>
+</div>
 
-날짜별 전체 픽셀 수는 28,413~33,427개 범위였다. 음수 추정 픽셀 비율은 5월 13일이 73.13%로 압도적으로 높았고, 나머지 날짜는 0.72~8.40%에 그쳤다. 이에 따라 음수를 제외한 분석 픽셀 수는 5월 13일이 8,394개로 가장 적었으며, 다른 날짜는 26,780~32,739개였다. 5월 13일은 기준 픽셀 자체가 음수로 산출되어 대표면적·대표비율 분석에서 제외하였다.
+주: 유효 수면 면적은 음수 추정 픽셀을 제외한 수면 픽셀의 면적 합으로, 대표비율의 분모로 사용하였다. 차이는 기준 픽셀 농도에서 기준 픽셀을 포함한 3×3 유효 수역 픽셀의 중앙값을 뺀 값이며, 절댓값이 5 mg/m³ 이하인 경우 국지적 일관성 기준을 충족한 것으로 분류하였다. 분석은 기준을 충족한 6개 날짜와, 미충족 2개 날짜를 포함한 8개 날짜로 나누어 수행하였다. 국지적 불일치는 위성 관측오류를 직접적으로 의미하지 않는다. Chl-a 농도는 5~9월 자료군 회귀식(Chl-a = 191.688874 × NDCI + 23.757085)으로 추정하였다. 2026-05-13은 기준 픽셀의 추정 농도가 음수여서 분석에서 제외하였다.
 
-<table class="report-table" id="table-chla-quantiles">
-  <caption>
-    표 6. 날짜별 클로로필-a 추정값의 분위수 통계 (mg/m³)
-  </caption>
+#### 6.3.2 수역 농도 분포와 현재 채수지점 농도의 상대적 위치
+
+6개 날짜에서 유효 수면 픽셀의 추정 Chl-a 중앙값은 5월에 18.994~21.786 mg/m³, 6~9월에 43.467~51.261 mg/m³였다(표 6). 8개 날짜 모두에서 유효 수면의 평균 농도가 중앙값보다 0.80~8.61 mg/m³ 높아, 농도 분포는 고농도 쪽으로 치우쳐 있었다. 수역 농도의 사분위범위는 5월 8일이 4.71 mg/m³로 가장 좁았고, 나머지 5개 날짜는 10.34~18.68 mg/m³였다.
+
+6개 날짜에서 현재 채수지점의 추정 농도는 17.662~51.559 mg/m³, 백분위 순위는 15.20~54.06%였다. 8월 1일을 제외한 5개 날짜에서는 현재 채수지점의 농도가 수역의 제1사분위수와 제3사분위수 사이(백분위 34.66~54.06%)에 있었으며, 8월 1일에는 제1사분위수(37.189 mg/m³)보다 낮은 34.975 mg/m³(백분위 15.20%)였다.
+
+국지적 일관성 기준을 충족하지 못한 두 날짜에는 현재 채수지점의 농도가 수역 분포의 양 끝에 위치하였다. 5월 18일 기준 픽셀의 농도(5.275 mg/m³, 백분위 5.62%)는 유효 수면 중앙값(21.631 mg/m³)보다 16.356 mg/m³ 낮았으나, 3×3 수역 픽셀 중앙값(23.96 mg/m³)과 유효 수면 중앙값의 차이는 2.33 mg/m³였다. 9월 12일 기준 픽셀의 농도(54.619 mg/m³, 백분위 89.59%)는 유효 수면 중앙값(29.877 mg/m³)보다 24.742 mg/m³ 높았으나, 3×3 수역 픽셀 중앙값(35.15 mg/m³)과 유효 수면 중앙값의 차이는 5.27 mg/m³였다. 이에 따라 8개 날짜에서 현재 채수지점의 백분위 순위 범위는 5.62~89.59%로 넓어졌다.
+
+<div class="report-table-wrap">
+<table class="report-table" id="table-chla-distribution">
+  <caption>표 6. 날짜별 유효 수면의 클로로필-a 추정 농도 분포와 현재 채수지점 농도</caption>
   <thead>
     <tr>
       <th scope="col">촬영 날짜</th>
-      <th scope="col">최솟값</th>
-      <th scope="col">제1사분위수</th>
-      <th scope="col">중앙값</th>
-      <th scope="col">제3사분위수</th>
-      <th scope="col">최댓값</th>
+      <th scope="col">제1사분위수<br><span style="white-space:nowrap">(mg/m³)</span></th>
+      <th scope="col">중앙값<br><span style="white-space:nowrap">(mg/m³)</span></th>
+      <th scope="col">평균<br><span style="white-space:nowrap">(mg/m³)</span></th>
+      <th scope="col">제3사분위수<br><span style="white-space:nowrap">(mg/m³)</span></th>
+      <th scope="col">현재 채수지점<br>농도 (mg/m³)</th>
+      <th scope="col">백분위 순위<br><span style="white-space:nowrap">(%)</span></th>
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>2026-05-08</td>
-      <td>0.054</td>
-      <td>16.647</td>
-      <td>18.994</td>
-      <td>21.359</td>
-      <td>114.473</td>
-    </tr>
-    <tr>
-      <td>2026-05-13</td>
-      <td>0.001</td>
-      <td>6.532</td>
-      <td>13.828</td>
-      <td>32.190</td>
-      <td>215.446</td>
-    </tr>
-    <tr>
-      <td>2026-05-15</td>
-      <td>0.003</td>
-      <td>16.315</td>
-      <td>21.786</td>
-      <td>26.659</td>
-      <td>125.261</td>
-    </tr>
-    <tr>
-      <td>2026-05-18</td>
-      <td>0.003</td>
-      <td>14.669</td>
-      <td>21.631</td>
-      <td>27.302</td>
-      <td>146.040</td>
-    </tr>
-    <tr>
-      <td>2026-06-12</td>
-      <td>0.019</td>
-      <td>38.758</td>
-      <td>44.078</td>
-      <td>55.497</td>
-      <td>142.837</td>
-    </tr>
-    <tr>
-      <td>2026-08-01</td>
-      <td>0.044</td>
-      <td>37.189</td>
-      <td>43.467</td>
-      <td>55.871</td>
-      <td>215.446</td>
-    </tr>
-    <tr>
-      <td>2026-08-06</td>
-      <td>0.124</td>
-      <td>40.170</td>
-      <td>46.800</td>
-      <td>54.905</td>
-      <td>195.952</td>
-    </tr>
-    <tr>
-      <td>2026-09-12</td>
-      <td>0.124</td>
-      <td>22.730</td>
-      <td>29.877</td>
-      <td>41.273</td>
-      <td>144.571</td>
-    </tr>
-    <tr>
-      <td>2026-09-30</td>
-      <td>0.050</td>
-      <td>45.376</td>
-      <td>51.261</td>
-      <td>59.255</td>
-      <td>157.747</td>
-    </tr>
+    <tr><td style="white-space:nowrap">2026-05-08</td><td>16.647</td><td>18.994</td><td>19.789</td><td>21.359</td><td>17.662</td><td>35.15</td></tr>
+    <tr><td style="white-space:nowrap">2026-05-15</td><td>16.315</td><td>21.786</td><td>22.618</td><td>26.659</td><td>20.438</td><td>42.65</td></tr>
+    <tr style="background:#f4f4f4"><td style="white-space:nowrap">2026-05-18†</td><td>14.669</td><td>21.631</td><td>22.573</td><td>27.302</td><td>5.275</td><td>5.62</td></tr>
+    <tr><td style="white-space:nowrap">2026-06-12</td><td>38.758</td><td>44.078</td><td>48.882</td><td>55.497</td><td>45.370</td><td>54.06</td></tr>
+    <tr><td style="white-space:nowrap">2026-08-01</td><td>37.189</td><td>43.467</td><td>52.077</td><td>55.871</td><td>34.975</td><td>15.20</td></tr>
+    <tr><td style="white-space:nowrap">2026-08-06</td><td>40.170</td><td>46.800</td><td>49.591</td><td>54.905</td><td>42.788</td><td>34.66</td></tr>
+    <tr style="background:#f4f4f4"><td style="white-space:nowrap">2026-09-12†</td><td>22.730</td><td>29.877</td><td>33.497</td><td>41.273</td><td>54.619</td><td>89.59</td></tr>
+    <tr><td style="white-space:nowrap">2026-09-30</td><td>45.376</td><td>51.261</td><td>53.264</td><td>59.255</td><td>51.559</td><td>51.45</td></tr>
   </tbody>
 </table>
+</div>
 
-추정 Chl-a 중앙값은 5월 8일 18.994mg/m³, 5월 13일 13.828mg/m³, 5월 15일 21.786mg/m³, 5월 18일 21.631mg/m³, 6월 12일 44.078mg/m³, 8월 1일 43.467mg/m³, 8월 6일 46.800mg/m³, 9월 12일 29.877mg/m³, 9월 30일 51.261mg/m³이다.
+주: 분위수와 평균은 음수 추정 픽셀을 제외한 유효 수면 픽셀을 대상으로 산출하였다. 현재 채수지점 농도는 채수지점 좌표가 속한 단일 픽셀의 추정 농도이며, 백분위 순위는 같은 날짜의 유효 수면 픽셀 분포를 기준으로 산출하였다. † 국지적 일관성 기준 미충족일(표 5).
 
-<table class="report-table" id="table-current-point-chla">
-  <caption>
-    표 7. 날짜별 현재 채수지점의 클로로필-a 농도와 백분위 순위
-  </caption>
-  <thead>
-    <tr>
-      <th scope="col">촬영 날짜</th>
-      <th scope="col">현재 채수지점 농도 (mg/m³)</th>
-      <th scope="col">백분위 순위 (%)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>2026-05-08</td>
-      <td>17.662</td>
-      <td>35.15</td>
-    </tr>
-    <tr>
-      <td>2026-05-13</td>
-      <td>-167.932</td>
-      <td>—</td>
-    </tr>
-    <tr>
-      <td>2026-05-15</td>
-      <td>20.438</td>
-      <td>42.65</td>
-    </tr>
-    <tr>
-      <td>2026-05-18</td>
-      <td>5.275</td>
-      <td>5.62</td>
-    </tr>
-    <tr>
-      <td>2026-06-12</td>
-      <td>45.370</td>
-      <td>54.06</td>
-    </tr>
-    <tr>
-      <td>2026-08-01</td>
-      <td>34.975</td>
-      <td>15.20</td>
-    </tr>
-    <tr>
-      <td>2026-08-06</td>
-      <td>42.788</td>
-      <td>34.66</td>
-    </tr>
-    <tr>
-      <td>2026-09-12</td>
-      <td>54.619</td>
-      <td>89.59</td>
-    </tr>
-    <tr>
-      <td>2026-09-30</td>
-      <td>51.559</td>
-      <td>51.45</td>
-    </tr>
-  </tbody>
-</table>
-
-백분위 순위는 같은 날짜의 유효 수면 픽셀을 기준으로 산출하였다. 2026-05-13은 현재 채수지점의 추정 농도가 -167.932 mg/m³로 음수이므로 백분위 순위를 제시하지 않았으며, 해당 날짜는 대표면적·대표비율 분석에서도 제외하였다.
-표 7에서 보는 것처럼 현재 채수지점의 백분위 순위는 5.62%에서 89.59%까지 넓게 변동했다.
+#### 6.3.3 편차 분포와 공간적 대표 범위
 
 <figure class="report-figure" id="figure-6">
   <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin-bottom:1rem;">
     <a href="{{ '/figures/figure6.Deviationmap_0508.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure6.Deviationmap_0508.png' | relative_url }}" alt="2026년 5월 8일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
-    </a>
-    <a href="{{ '/figures/figure6.Deviationmap_0513.png' | relative_url }}" target="_blank" rel="noopener">
-      <img src="{{ '/figures/figure6.Deviationmap_0513.png' | relative_url }}" alt="2026년 5월 13일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
     </a>
     <a href="{{ '/figures/figure6.Deviationmap_0515.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure6.Deviationmap_0515.png' | relative_url }}" alt="2026년 5월 15일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
@@ -705,12 +541,13 @@ Bias가 양수이면 주변 수역이 채수지점보다 평균적으로 높은 
     </a>
   </div>
   <figcaption>
-    <strong>그림 6. 현재 채수지점 기준 클로로필-a 편차 지도의 시계열 변화</strong>
+    <strong>그림 6. 현재 채수지점 기준 날짜별 클로로필-a 편차 지도.</strong>
+    편차 D는 각 수면 픽셀의 추정 Chl-a에서 현재 채수지점 기준 픽셀의 추정 Chl-a를 뺀 값(mg/m³)이며,
+    회색은 추정 Chl-a가 음수인 결측 픽셀이다. 5월 18일과 9월 12일은 국지적 일관성 기준 미충족일이다(표 5).
   </figcaption>
 </figure>
 
-현재 채수지점 단일 픽셀의 추정 Chl-a 농도를 기준으로 각 픽셀의 편차(D = 해당 픽셀 추정 Chl-a - 기준 픽셀 추정 Chl-a, mg/m³)를 산출했다. 5월 13일은 기준 픽셀 추정 농도가 음수로 산출되고 수면 상당 부분이 결측(Chl-a<0)으로 나타났다.
-5월 8일은  –5≤D<5 구간이, 5월 18일은 D>15 구간이 넓게 분포했다. 9월 12일은  D<-15의 구간이 대부분을 차지하고 5월 15일, 6월 12일, 8월 1일, 8월 6일, 9월 30일에는 여러 편차 구간이 혼재했다. 
+현재 채수지점 기준 픽셀에 대한 각 수면 픽셀의 편차(D)를 지도화한 결과는 그림 6과 같다. 6개 날짜 중 5월 8일에는 분석 영역 본류의 대부분이 −5 ≤ D ≤ 5 구간에 해당하였다. 나머지 5개 날짜(5월 15일, 6월 12일, 8월 1일, 8월 6일, 9월 30일)에는 여러 편차 구간이 혼재하였으며, 채수지점 인근보다 분석 영역 북서쪽의 상류 끝단과 채수지점 남동쪽의 하류 구간에서 편차가 크게 나타났다. 하류 구간의 편차 방향은 날짜에 따라 달라, 6월 12일·8월 1일·8월 6일에는 양의 편차가, 5월 15일·9월 30일에는 음의 편차가 주로 나타났다. 국지적 일관성 기준을 충족하지 못한 5월 18일과 9월 12일에는 본류 대부분이 각각 D > 15, D < −15 구간으로 나타나, 수역 전체가 기준 픽셀과 한 방향으로 크게 차이 났다.
 
 <figure class="report-figure" id="figure-7">
   <a href="{{ '/figures/figure7.AbsoluteDeviation_AreaPercentage_current.png' | relative_url }}"
@@ -721,26 +558,31 @@ Bias가 양수이면 주변 수역이 채수지점보다 평균적으로 높은 
       loading="lazy">
   </a>
   <figcaption>
-    <strong>그림 7. 현재 채수지점 기준 절대편차 구간별 면적 비율</strong>
+    <strong>그림 7. 현재 채수지점 기준 절대편차 구간별 면적 비율.</strong>
+    면적 비율의 분모는 날짜별 유효 수면 면적이며, 절대편차 0~5 mg/m³ 구간이 대표 범위에 해당한다.
+    5월 18일과 9월 12일은 국지적 일관성 기준 미충족일이다(표 5).
   </figcaption>
 </figure>
+
+6개 날짜에서 현재 채수지점과의 절대편차가 15 mg/m³를 초과하는 수면의 비율은 4.02~35.93%(평균 19.82%)였다(그림 7; 표 7). 5월 8일(4.02%)과 5월 15일(12.72%)을 제외한 4개 날짜에서는 이 비율이 19.40~35.93%였다. 5월 18일과 9월 12일에는 각각 55.84%, 75.87%로 유효 수면의 절반 이상을 차지하였다.
 
 <figure class="report-figure" id="figure-8">
   <a href="{{ '/figures/figure8.MAE_Bias_current.png' | relative_url }}"
      target="_blank" rel="noopener">
     <img
       src="{{ '/figures/figure8.MAE_Bias_current.png' | relative_url }}"
-      alt="현재 채수지점 기준 평균절대오차(MAE)와 평균편차(Bias)의 시계열 변화"
+      alt="현재 채수지점 기준 평균절대편차(MAE)와 편차평균(Bias)의 시계열 변화"
       loading="lazy">
   </a>
   <figcaption>
-    <strong>그림 8. 현재 채수지점 기준 평균절대오차(MAE)와 평균편차(Bias)의 시계열 변화.</strong>
+    <strong>그림 8. 현재 채수지점 기준 날짜별 평균절대편차(MAE)와 편차평균(Bias).</strong>
+    Bias가 양수이면 유효 수면의 평균 추정 농도가 현재 채수지점보다 높고, 음수이면 낮음을 의미한다.
+    5월 18일과 9월 12일은 국지적 일관성 기준 미충족일이다(표 5).
   </figcaption>
 </figure>
 
-5월 8일 MAE 4.05, Bias +2.13로 가장 낮았으며, 9월 12일 MAE 23.79, Bias -21.12로 절대 크기가 가장 컸다. 그 외 시기는 5월 15일 7.80(+2.18), 9월 30일 9.80(+1.70), 8월 6일 11.26(+6.80), 6월 12일 11.87(+3.51), 5월 18일 17.57(+17.30), 8월 1일 18.64(+17.10) 순으로 나타났다.
- Bias는 9월 12일을 제외하면 모두 양수로, 현재 채수지점이 주변 수면의 농도를 전반적으로 과소 추정하는 경향을 보였다. 다만 9월 12일에는 Bias가 -21.12로 기준 픽셀이 주변 수면보다 농도를 높게 추정한 날도 있었다.
-  
+수역 전체와 현재 채수지점 사이의 평균절대편차(MAE)는 6개 날짜에서 4.05~18.64 mg/m³(평균 10.57 mg/m³)였으며, 대표 범위 판정의 허용차이(5 mg/m³)보다 작은 날은 5월 8일뿐이었다(그림 8; 표 7). 편차평균(Bias)은 6개 날짜 모두 양수(+1.70~+17.10 mg/m³)로, 유효 수면의 평균 추정 농도가 현재 채수지점보다 높았다. Bias가 가장 컸던 8월 1일(+17.10 mg/m³)에는 MAE(18.64 mg/m³)와 Bias의 크기가 비슷하여, 유효 수면 대부분의 농도가 현재 채수지점보다 높았다. 5월 18일과 9월 12일을 포함한 8개 날짜에서는 MAE가 4.05~23.79 mg/m³(평균 13.10 mg/m³)였으며, 두 날짜에도 MAE와 Bias의 절댓값이 비슷하였다(5월 18일 17.57, +17.30 mg/m³; 9월 12일 23.79, −21.12 mg/m³). 9월 12일은 8개 날짜 중 Bias가 음수인 유일한 날이었다.
+
 <figure class="report-figure" id="figure-9">
   <a href="{{ '/figures/figure9.RepresentativeArea_Ratio_current.png' | relative_url }}"
      target="_blank" rel="noopener">
@@ -750,104 +592,47 @@ Bias가 양수이면 주변 수역이 채수지점보다 평균적으로 높은 
       loading="lazy">
   </a>
   <figcaption>
-    <strong>그림 9. 현재 채수지점 기준 대표면적과 대표비율의 시계열 변화</strong>
+    <strong>그림 9. 현재 채수지점 기준 날짜별 대표면적과 대표비율.</strong>
+    대표 범위는 현재 채수지점 기준 픽셀과의 절대편차가 5 mg/m³ 이하인 유효 수면이다.
+    5월 18일과 9월 12일은 국지적 일관성 기준 미충족일이다(표 5).
   </figcaption>
 </figure>
 
-대표면적과 대표비율은 기준 픽셀과의 절대 농도 차이가 5 mg/m³ 이하인 수면을 대상으로 산출했다. 음수 추정값은 제외했으며, 기준 픽셀이 음수로 산출된 2026-05-13은 분석에서 제외했다. 5월 8일 8.897km²(78.79%)로 가장 높았고, 9월 12일 1.012km²(8.19%)로 가장 낮았다. 그 외 시기는 5월 15일 5.098km²(47.55%), 9월 30일 4.986km²(38.39%), 8월 6일 4.009km²(36.15%), 8월 1일 4.229km²(33.73%), 6월 12일 4.311km²(32.89%), 5월 18일 1.588km²(13.86%)이다.
+절대편차 5 mg/m³ 이하의 수면으로 산출한 현재 채수지점의 대표면적은 6개 날짜에서 4.009~8.897 km², 대표비율은 32.89~78.79%(평균 44.58%)였다(그림 9; 표 7). 대표비율이 50%를 넘은 날은 5월 8일(8.897 km², 78.79%)뿐이었으며, 나머지 5개 날짜는 5월 15일 47.55%, 9월 30일 38.39%, 8월 6일 36.15%, 8월 1일 33.73%, 6월 12일 32.89%였다. 5월 18일과 9월 12일의 대표비율은 각각 13.86%(1.588 km²), 8.19%(1.012 km²)였으며, 두 날짜를 포함한 8개 날짜의 대표비율은 8.19~78.79%(평균 36.19%)였다.
 
 <div class="report-table-wrap">
-  <table class="report-table">
-    <caption>표 8. 현재 채수지점의 기준 픽셀과 인접 수역 간 Chl-a 추정 농도 비교 및 국지적 일관성 평가</caption>
-    <thead>
-      <tr>
-        <th scope="col">촬영일</th>
-        <th scope="col">기준 픽셀 Chl-a<br>(mg/m³)</th>
-        <th scope="col">3×3 수역 픽셀 중앙값<br>(mg/m³)</th>
-        <th scope="col">편차<br>(mg/m³)</th>
-        <th scope="col">절대편차<br>(mg/m³)</th>
-        <th scope="col">국지적 일관성<br>기준 충족 여부</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>2026-05-08</td>
-        <td>17.66</td>
-        <td>18.33</td>
-        <td>-0.67</td>
-        <td>0.67</td>
-        <td>충족</td>
-      </tr>
-      <tr>
-        <td>2026-05-15</td>
-        <td>20.44</td>
-        <td>20.44</td>
-        <td>0.00</td>
-        <td>0.00</td>
-        <td>충족</td>
-      </tr>
-      <tr>
-        <td><strong>2026-05-18</strong></td>
-        <td>5.27</td>
-        <td>23.96</td>
-        <td><strong>-18.69</strong></td>
-        <td><strong>18.69</strong></td>
-        <td><strong>미충족</strong></td>
-      </tr>
-      <tr>
-        <td>2026-06-12</td>
-        <td>45.37</td>
-        <td>40.80</td>
-        <td>+4.57</td>
-        <td>4.57</td>
-        <td>충족</td>
-      </tr>
-      <tr>
-        <td>2026-08-01</td>
-        <td>34.97</td>
-        <td>37.74</td>
-        <td>-2.76</td>
-        <td>2.76</td>
-        <td>충족</td>
-      </tr>
-      <tr>
-        <td>2026-08-06</td>
-        <td>42.79</td>
-        <td>41.13</td>
-        <td>+1.66</td>
-        <td>1.66</td>
-        <td>충족</td>
-      </tr>
-      <tr>
-        <td><strong>2026-09-12</strong></td>
-        <td>54.62</td>
-        <td>35.15</td>
-        <td><strong>+19.46</strong></td>
-        <td><strong>19.46</strong></td>
-        <td><strong>미충족</strong></td>
-      </tr>
-      <tr>
-        <td>2026-09-30</td>
-        <td>51.56</td>
-        <td>52.22</td>
-        <td>-0.66</td>
-        <td>0.66</td>
-        <td>충족</td>
-      </tr>
-    </tbody>
-  </table>
-  <p>
-    주: Chl-a 농도는 2021~2026년 5~9월 자료를 이용한
-    NDCI 회귀식(Chl-a = 191.688874 × NDCI + 23.757085)으로 추정하였다.
-    3×3 수역 픽셀 중앙값은 기준 픽셀을 포함한 9개 유효 수역 픽셀에서 산출하였다.
-    편차는 기준 픽셀 농도에서 3×3 수역 픽셀 중앙값을 뺀 값이다.
-    공간적 대표성 평가에 사용한 허용편차 ±5 mg/m³를 국지적 일관성 평가에도 적용하여,
-    절대편차가 5 mg/m³ 이하인 경우 기준을 충족한 것으로 분류하였다.
-    2026년 5월 18일과 9월 12일은 해당 기준을 초과하여
-    민감도 분석에서 제외 대상으로 분류하였다.
-    단, 국지적 불일치는 위성 관측오류를 직접적으로 의미하지 않는다.
-  </p>
+<table class="report-table" id="table-current-representativeness">
+  <caption>표 7. 현재 채수지점의 날짜별 공간적 대표성 지표와 분석 날짜 구성별 요약</caption>
+  <thead>
+    <tr>
+      <th scope="col">촬영 날짜</th>
+      <th scope="col">대표면적<br><span style="white-space:nowrap">(km²)</span></th>
+      <th scope="col">대표비율<br><span style="white-space:nowrap">(%)</span></th>
+      <th scope="col">절대편차 15 mg/m³<br>초과 면적 비율 (%)</th>
+      <th scope="col">MAE<br><span style="white-space:nowrap">(mg/m³)</span></th>
+      <th scope="col">Bias<br><span style="white-space:nowrap">(mg/m³)</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="white-space:nowrap">2026-05-08</td><td>8.897</td><td>78.79</td><td>4.02</td><td>4.05</td><td>+2.13</td></tr>
+    <tr><td style="white-space:nowrap">2026-05-15</td><td>5.098</td><td>47.55</td><td>12.72</td><td>7.80</td><td>+2.18</td></tr>
+    <tr style="background:#f4f4f4"><td style="white-space:nowrap">2026-05-18†</td><td>1.588</td><td>13.86</td><td>55.84</td><td>17.57</td><td>+17.30</td></tr>
+    <tr><td style="white-space:nowrap">2026-06-12</td><td>4.311</td><td>32.89</td><td>24.58</td><td>11.87</td><td>+3.51</td></tr>
+    <tr><td style="white-space:nowrap">2026-08-01</td><td>4.229</td><td>33.73</td><td>35.93</td><td>18.64</td><td>+17.10</td></tr>
+    <tr><td style="white-space:nowrap">2026-08-06</td><td>4.009</td><td>36.15</td><td>22.26</td><td>11.26</td><td>+6.80</td></tr>
+    <tr style="background:#f4f4f4"><td style="white-space:nowrap">2026-09-12†</td><td>1.012</td><td>8.19</td><td>75.87</td><td>23.79</td><td>−21.12</td></tr>
+    <tr><td style="white-space:nowrap">2026-09-30</td><td>4.986</td><td>38.39</td><td>19.40</td><td>9.80</td><td>+1.70</td></tr>
+    <tr style="background:#edf3ec"><th scope="row">6개 날짜 평균</th><td>5.255</td><td>44.58</td><td>19.82</td><td>10.57</td><td>+5.57</td></tr>
+    <tr style="background:#edf3ec"><th scope="row">6개 날짜 범위</th><td>4.009~8.897</td><td>32.89~78.79</td><td>4.02~35.93</td><td>4.05~18.64</td><td>+1.70~+17.10</td></tr>
+    <tr style="background:#edf3ec"><th scope="row">8개 날짜 평균</th><td>4.266</td><td>36.19</td><td>31.33</td><td>13.10</td><td>+3.70</td></tr>
+    <tr style="background:#edf3ec"><th scope="row">8개 날짜 범위</th><td>1.012~8.897</td><td>8.19~78.79</td><td>4.02~75.87</td><td>4.05~23.79</td><td>−21.12~+17.30</td></tr>
+  </tbody>
+</table>
 </div>
+
+주: 대표 범위는 현재 채수지점 기준 픽셀과의 절대편차가 5 mg/m³ 이하인 유효 수면이며, 대표비율과 면적 비율의 분모는 날짜별 유효 수면 면적이다. 6개 날짜는 국지적 일관성 기준을 충족한 날짜이며, 평균은 날짜별 값의 산술평균이다. † 국지적 일관성 기준 미충족일(표 5).
+
+요약하면, 국지적 일관성을 충족한 6개 날짜에서 현재 채수지점의 추정 농도는 대체로 수역 농도 분포의 중간 부근에 위치하였으나, 대표비율은 5월 8일을 제외하면 32.89~47.55%로 유효 수면의 절반 미만이었다. 5월 18일과 9월 12일을 포함하면 대표비율의 평균은 44.58%에서 36.19%로, 최솟값은 32.89%에서 8.19%로 낮아졌다.
 
 ### 6.4 세부목적 3 ·  기존·현재 채수지점의 공간적 대표 범위 비교를 통한 채수지점 변경의 적절성 평가
 
