@@ -531,15 +531,12 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
 #### 6.2.3 편차 분포와 공간적 대표 범위
 
 <figure class="report-figure" id="figure-6">
-  <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin-bottom:1rem;">
+  <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin-bottom:0.8rem;">
     <a href="{{ '/figures/figure6.Deviationmap_0508.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure6.Deviationmap_0508.png' | relative_url }}" alt="2026년 5월 8일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
     </a>
     <a href="{{ '/figures/figure6.Deviationmap_0515.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure6.Deviationmap_0515.png' | relative_url }}" alt="2026년 5월 15일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
-    </a>
-    <a href="{{ '/figures/figure6.Deviationmap_0518.png' | relative_url }}" target="_blank" rel="noopener">
-      <img src="{{ '/figures/figure6.Deviationmap_0518.png' | relative_url }}" alt="2026년 5월 18일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
     </a>
     <a href="{{ '/figures/figure6.Deviationmap_0612.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure6.Deviationmap_0612.png' | relative_url }}" alt="2026년 6월 12일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
@@ -550,17 +547,23 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
     <a href="{{ '/figures/figure6.Deviationmap_0806.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure6.Deviationmap_0806.png' | relative_url }}" alt="2026년 8월 6일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
     </a>
-    <a href="{{ '/figures/figure6.Deviationmap_0912.png' | relative_url }}" target="_blank" rel="noopener">
-      <img src="{{ '/figures/figure6.Deviationmap_0912.png' | relative_url }}" alt="2026년 9월 12일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
-    </a>
     <a href="{{ '/figures/figure6.Deviationmap_0930.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure6.Deviationmap_0930.png' | relative_url }}" alt="2026년 9월 30일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+  </div>
+  <p style="margin:0 0 0.5rem; padding-top:0.5rem; border-top:1px dashed #b9c4bc; font-size:0.9em; color:#62756f;">† 현재 채수지점 기준 픽셀의 국지적 일관성 기준 미충족일</p>
+  <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin-bottom:1rem;">
+    <a href="{{ '/figures/figure6.Deviationmap_0518.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure6.Deviationmap_0518.png' | relative_url }}" alt="2026년 5월 18일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+    <a href="{{ '/figures/figure6.Deviationmap_0912.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure6.Deviationmap_0912.png' | relative_url }}" alt="2026년 9월 12일 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
     </a>
   </div>
   <figcaption>
     <strong>그림 6. 현재 채수지점 기준 날짜별 클로로필-a 편차 지도.</strong>
     편차 D는 각 수면 픽셀의 추정 Chl-a에서 현재 채수지점 기준 픽셀의 추정 Chl-a를 뺀 값(mg/m³)이며,
-    회색은 추정 Chl-a가 음수인 결측 픽셀이다. 5월 18일과 9월 12일은 국지적 일관성 기준 미충족일이다(표 5).
+    회색은 추정 Chl-a가 음수인 결측 픽셀이다. 위의 6개 지도는 국지적 일관성 기준을 충족한 날짜이며, 아래의 5월 18일과 9월 12일(†)은 미충족일이다(표 5).
   </figcaption>
 </figure>
 
@@ -577,7 +580,7 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
   <figcaption>
     <strong>그림 7. 현재 채수지점 기준 절대편차 구간별 면적 비율.</strong>
     면적 비율의 분모는 날짜별 유효 수면 면적이며, 절대편차 0~5 mg/m³ 구간이 대표 범위에 해당한다.
-    5월 18일과 9월 12일은 국지적 일관성 기준 미충족일이다(표 5).
+    왼쪽은 현재 채수지점 기준 픽셀의 국지적 일관성 기준을 충족한 6개 날짜와 그 평균이며, 회색 바탕의 오른쪽은 미충족일(5월 18일, 9월 12일)이다(표 5).
   </figcaption>
 </figure>
 
@@ -594,7 +597,7 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
   <figcaption>
     <strong>그림 8. 현재 채수지점 기준 날짜별 평균절대편차(MAE)와 편차평균(Bias).</strong>
     Bias가 양수이면 유효 수면의 평균 추정 농도가 현재 채수지점보다 높고, 음수이면 낮음을 의미한다.
-    5월 18일과 9월 12일은 국지적 일관성 기준 미충족일이다(표 5).
+    점선은 현재 채수지점 기준 픽셀의 국지적 일관성 기준을 충족한 6개 날짜의 평균이며, 회색 바탕의 오른쪽은 미충족일(5월 18일, 9월 12일)이다(표 5).
   </figcaption>
 </figure>
 
@@ -611,7 +614,7 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
   <figcaption>
     <strong>그림 9. 현재 채수지점 기준 날짜별 대표면적과 대표비율.</strong>
     대표 범위는 현재 채수지점 기준 픽셀과의 절대편차가 5 mg/m³ 이하인 유효 수면이다.
-    5월 18일과 9월 12일은 국지적 일관성 기준 미충족일이다(표 5).
+    점선은 현재 채수지점 기준 픽셀의 국지적 일관성 기준을 충족한 6개 날짜의 평균이며, 회색 바탕의 오른쪽은 미충족일(5월 18일, 9월 12일)이다(표 5).
   </figcaption>
 </figure>
 
@@ -653,7 +656,7 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
 
 ### 6.3 세부목적 3 · 기존·현재 채수지점의 공간적 대표 범위 비교를 통한 채수지점 변경의 적절성 평가
 
-세부목적 3에는 세부목적 2와 동일한 8개 날짜, 유효 수면 픽셀 집합, 회귀식 및 허용차이(5 mg/m³)를 적용하였으며, 기준 농도를 추출하는 위치만 과거 채수지점으로 변경하였다. 결과는 세부목적 2와 같이 현재 채수지점 기준 픽셀의 국지적 일관성을 충족한 6개 날짜를 중심으로 제시하고, 8개 날짜의 결과를 함께 제시하였다(표 5). 국지적 일관성 평가는 현재 채수지점 기준 픽셀에 대해서만 수행하였다.
+세부목적 3에는 세부목적 2와 동일한 8개 날짜, 유효 수면 픽셀 집합, 회귀식 및 허용차이(5 mg/m³)를 적용하였으며, 기준 농도를 추출하는 위치만 과거 채수지점으로 변경하였다. 결과는 세부목적 2와 같이 현재 채수지점 기준 픽셀의 국지적 일관성을 충족한 6개 날짜를 중심으로 제시하고, 8개 날짜의 결과를 함께 제시하였다(표 5). 과거 채수지점 기준 픽셀의 L(t)는 8개 날짜에서 −3.93~+4.93 mg/m³(6개 날짜에서는 −3.32~+3.42 mg/m³)로 모든 날짜에서 국지적 일관성 기준을 충족하였으며, 3×3 창 안에 음수 추정 픽셀은 없었다. 절댓값이 가장 큰 날은 5월 18일(+4.93 mg/m³)이었다.
 
 #### 6.3.1 과거 채수지점 농도의 상대적 위치
 
@@ -693,15 +696,12 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
 #### 6.3.2 과거 채수지점의 편차 분포와 공간적 대표 범위
 
 <figure class="report-figure" id="figure-10">
-  <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin-bottom:1rem;">
+  <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin-bottom:0.8rem;">
     <a href="{{ '/figures/figure10.Deviationmap_past_0508.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure10.Deviationmap_past_0508.png' | relative_url }}" alt="2026년 5월 8일 과거 채수지점 기준 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
     </a>
     <a href="{{ '/figures/figure10.Deviationmap_past_0515.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure10.Deviationmap_past_0515.png' | relative_url }}" alt="2026년 5월 15일 과거 채수지점 기준 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
-    </a>
-    <a href="{{ '/figures/figure10.Deviationmap_past_0518.png' | relative_url }}" target="_blank" rel="noopener">
-      <img src="{{ '/figures/figure10.Deviationmap_past_0518.png' | relative_url }}" alt="2026년 5월 18일 과거 채수지점 기준 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
     </a>
     <a href="{{ '/figures/figure10.Deviationmap_past_0612.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure10.Deviationmap_past_0612.png' | relative_url }}" alt="2026년 6월 12일 과거 채수지점 기준 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
@@ -712,17 +712,23 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
     <a href="{{ '/figures/figure10.Deviationmap_past_0806.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure10.Deviationmap_past_0806.png' | relative_url }}" alt="2026년 8월 6일 과거 채수지점 기준 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
     </a>
-    <a href="{{ '/figures/figure10.Deviationmap_past_0912.png' | relative_url }}" target="_blank" rel="noopener">
-      <img src="{{ '/figures/figure10.Deviationmap_past_0912.png' | relative_url }}" alt="2026년 9월 12일 과거 채수지점 기준 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
-    </a>
     <a href="{{ '/figures/figure10.Deviationmap_past_0930.png' | relative_url }}" target="_blank" rel="noopener">
       <img src="{{ '/figures/figure10.Deviationmap_past_0930.png' | relative_url }}" alt="2026년 9월 30일 과거 채수지점 기준 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+  </div>
+  <p style="margin:0 0 0.5rem; padding-top:0.5rem; border-top:1px dashed #b9c4bc; font-size:0.9em; color:#62756f;">† 현재 채수지점 기준 픽셀의 국지적 일관성 기준 미충족일</p>
+  <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin-bottom:1rem;">
+    <a href="{{ '/figures/figure10.Deviationmap_past_0518.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure10.Deviationmap_past_0518.png' | relative_url }}" alt="2026년 5월 18일 과거 채수지점 기준 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+    <a href="{{ '/figures/figure10.Deviationmap_past_0912.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure10.Deviationmap_past_0912.png' | relative_url }}" alt="2026년 9월 12일 과거 채수지점 기준 편차 지도" loading="lazy" style="width:100%; height:auto; display:block;">
     </a>
   </div>
   <figcaption>
     <strong>그림 10. 과거 채수지점 기준 날짜별 클로로필-a 편차 지도.</strong>
     편차 D는 각 수면 픽셀의 추정 Chl-a에서 과거 채수지점 기준 픽셀의 추정 Chl-a를 뺀 값(mg/m³)이며,
-    회색은 추정 Chl-a가 음수인 결측 픽셀이다. 5월 18일과 9월 12일은 현재 채수지점 기준 픽셀의 국지적 일관성 기준 미충족일이다(표 5).
+    회색은 추정 Chl-a가 음수인 결측 픽셀이다. 위의 6개 지도는 현재 채수지점 기준 픽셀의 국지적 일관성 기준을 충족한 날짜이며, 아래의 5월 18일과 9월 12일(†)은 미충족일이다(표 5).
   </figcaption>
 </figure>
 
@@ -739,7 +745,7 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
   <figcaption>
     <strong>그림 11. 과거 채수지점 기준 절대편차 구간별 면적 비율.</strong>
     면적 비율의 분모는 날짜별 유효 수면 면적이며, 절대편차 0~5 mg/m³ 구간이 대표 범위에 해당한다.
-    5월 18일과 9월 12일은 현재 채수지점 기준 픽셀의 국지적 일관성 기준 미충족일이다(표 5).
+    왼쪽은 현재 채수지점 기준 픽셀의 국지적 일관성 기준을 충족한 6개 날짜와 그 평균이며, 회색 바탕의 오른쪽은 미충족일(5월 18일, 9월 12일)이다(표 5).
   </figcaption>
 </figure>
 
@@ -756,7 +762,7 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
   <figcaption>
     <strong>그림 12. 과거 채수지점 기준 날짜별 평균절대편차(MAE)와 편차평균(Bias).</strong>
     Bias가 양수이면 유효 수면의 평균 추정 농도가 과거 채수지점보다 높고, 음수이면 낮음을 의미한다.
-    5월 18일과 9월 12일은 현재 채수지점 기준 픽셀의 국지적 일관성 기준 미충족일이다(표 5).
+    점선은 현재 채수지점 기준 픽셀의 국지적 일관성 기준을 충족한 6개 날짜의 평균이며, 회색 바탕의 오른쪽은 미충족일(5월 18일, 9월 12일)이다(표 5).
   </figcaption>
 </figure>
 
@@ -773,7 +779,7 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
   <figcaption>
     <strong>그림 13. 과거 채수지점 기준 날짜별 대표면적과 대표비율.</strong>
     대표 범위는 과거 채수지점 기준 픽셀과의 절대편차가 5 mg/m³ 이하인 유효 수면이다.
-    5월 18일과 9월 12일은 현재 채수지점 기준 픽셀의 국지적 일관성 기준 미충족일이다(표 5).
+    점선은 현재 채수지점 기준 픽셀의 국지적 일관성 기준을 충족한 6개 날짜의 평균이며, 회색 바탕의 오른쪽은 미충족일(5월 18일, 9월 12일)이다(표 5).
   </figcaption>
 </figure>
 
@@ -824,7 +830,7 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
   <figcaption>
     <strong>그림 14. 날짜별 과거·현재 채수지점의 대표면적과 대표비율 차이(현재 − 과거).</strong>
     양수이면 현재 채수지점의 대표 범위가 더 크고, 음수이면 과거 채수지점의 대표 범위가 더 큼을 의미한다.
-    5월 18일과 9월 12일은 현재 채수지점 기준 픽셀의 국지적 일관성 기준 미충족일이다(표 5).
+    점선은 현재 채수지점 기준 픽셀의 국지적 일관성 기준을 충족한 6개 날짜의 평균이며, 회색 바탕의 오른쪽은 미충족일(5월 18일, 9월 12일)이다(표 5).
   </figcaption>
 </figure>
 
@@ -865,6 +871,109 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
 주: 차이는 현재 채수지점의 값에서 과거 채수지점의 값을 뺀 값이다. 대표면적·대표비율 차이가 음수이면 과거 채수지점의 대표 범위가 더 크고, MAE 차이가 양수이면 현재 채수지점과 수역 전체의 평균 절대편차가 더 큼을 의미한다. 평균은 날짜별 값의 산술평균이다. † 현재 채수지점 기준 픽셀의 국지적 일관성 기준 미충족일(표 5).
 
 요약하면, 국지적 일관성을 충족한 6개 날짜에서 과거·현재 채수지점의 대표비율 차이는 평균 −2.03%p로 대부분의 날짜에서 작았으며, 두 지점 모두 5월 8일을 제외하면 대표비율이 50% 미만이었다. 8개 날짜에서 나타난 현재 채수지점의 대표비율 감소(평균 −5.00%p)는 주로 5월 18일과 9월 12일의 차이에서 비롯되었다.
+
+#### 6.3.4 대표 범위의 네 가지 구분과 공통 사각지대
+
+유효 수면을 두 지점의 대표 여부에 따라 네 가지로 구분한 결과, 6개 날짜에서 두 지점 모두에서 대표되는 수면은 유효 수면의 17.36~78.60%(평균 36.46%), 현재 지점에서만 대표되는 수면은 0.19~16.37%(평균 8.13%), 과거 지점에서만 대표되는 수면은 0.40~19.54%(평균 10.16%), 두 지점 모두에서 대표되지 않는 수면(공통 사각지대)은 20.81~58.47%(평균 45.26%)였다(그림 15; 표 11). 공통 사각지대는 5월 8일을 제외한 5개 날짜에서 네 구분 가운데 가장 넓었으며, 이 5개 날짜에서 유효 수면의 38.40~58.47%(4.117~7.020 km²)를 차지하였다. 두 지점의 기준 농도 차이는 6개 날짜에서 0.09~6.19 mg/m³였으며, 차이가 가장 컸던 8월 1일(6.19 mg/m³)에 두 지점 모두에서 대표되는 수면의 비율이 가장 낮았다(17.36%).
+
+<figure class="report-figure" id="figure-15">
+  <a href="{{ '/figures/figure15.FourClass_AreaPercentage.png' | relative_url }}"
+     target="_blank" rel="noopener">
+    <img
+      src="{{ '/figures/figure15.FourClass_AreaPercentage.png' | relative_url }}"
+      alt="날짜별 과거·현재 채수지점 기준 대표 범위의 네 가지 구분 면적 비율"
+      loading="lazy">
+  </a>
+  <figcaption>
+    <strong>그림 15. 날짜별 과거·현재 채수지점 기준 대표 범위의 네 가지 구분 면적 비율.</strong>
+    각 지점의 대표 여부는 기준 픽셀과의 절대편차가 5 mg/m³ 이하인지로 판정하였으며, 비율의 분모는 날짜별 유효 수면 면적이다.
+    왼쪽은 현재 채수지점 기준 픽셀의 국지적 일관성 기준을 충족한 6개 날짜와 그 평균이며, 회색 바탕의 오른쪽은 미충족일(5월 18일, 9월 12일)이다(표 5).
+  </figcaption>
+</figure>
+
+현재 지점에서만 대표되는 수면은 채수 위치 변경에 따라 대표 범위가 확보된 부분, 과거 지점에서만 대표되는 수면은 축소된 부분에 해당하며, 두 비율의 차이는 표 10의 대표비율 차이와 같다. 6개 날짜 가운데 5개 날짜에서 과거 지점에서만 대표되는 수면이 더 넓었으나, 두 구분을 합한 비율은 0.59~35.91%(평균 18.29%)로 6개 날짜 모두에서 같은 날짜의 공통 사각지대보다 작았다. 즉 채수 위치 변경에 따라 대표 여부가 달라진 수면보다 두 지점 모두에서 대표되지 않는 수면이 더 넓었다.
+
+공통 사각지대를 농도 차이의 방향으로 나누면, 두 지점의 기준 농도보다 모두 5 mg/m³를 넘게 높은 수면이 6개 날짜 평균 유효 수면의 30.18%(15.71~42.88%), 모두 5 mg/m³를 넘게 낮은 수면이 평균 15.08%(3.84~22.27%)였으며, 5월 15일을 제외한 5개 날짜에서 높은 쪽의 면적이 더 넓었다. 지도에서 공통 사각지대는 두 채수지점 주변보다 두 지점에서 상류(북서쪽)와 하류(남동쪽)로 떨어진 구간에서 넓게 나타났다(그림 16).
+
+<figure class="report-figure" id="figure-16">
+  <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin-bottom:0.8rem;">
+    <a href="{{ '/figures/figure16.FourClass_map_0508.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure16.FourClass_map_0508.png' | relative_url }}" alt="2026년 5월 8일 과거·현재 채수지점 기준 대표 범위 구분 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+    <a href="{{ '/figures/figure16.FourClass_map_0515.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure16.FourClass_map_0515.png' | relative_url }}" alt="2026년 5월 15일 과거·현재 채수지점 기준 대표 범위 구분 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+    <a href="{{ '/figures/figure16.FourClass_map_0612.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure16.FourClass_map_0612.png' | relative_url }}" alt="2026년 6월 12일 과거·현재 채수지점 기준 대표 범위 구분 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+    <a href="{{ '/figures/figure16.FourClass_map_0801.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure16.FourClass_map_0801.png' | relative_url }}" alt="2026년 8월 1일 과거·현재 채수지점 기준 대표 범위 구분 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+    <a href="{{ '/figures/figure16.FourClass_map_0806.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure16.FourClass_map_0806.png' | relative_url }}" alt="2026년 8월 6일 과거·현재 채수지점 기준 대표 범위 구분 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+    <a href="{{ '/figures/figure16.FourClass_map_0930.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure16.FourClass_map_0930.png' | relative_url }}" alt="2026년 9월 30일 과거·현재 채수지점 기준 대표 범위 구분 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+  </div>
+  <p style="margin:0 0 0.5rem; padding-top:0.5rem; border-top:1px dashed #b9c4bc; font-size:0.9em; color:#62756f;">† 현재 채수지점 기준 픽셀의 국지적 일관성 기준 미충족일</p>
+  <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; margin-bottom:1rem;">
+    <a href="{{ '/figures/figure16.FourClass_map_0518.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure16.FourClass_map_0518.png' | relative_url }}" alt="2026년 5월 18일 과거·현재 채수지점 기준 대표 범위 구분 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+    <a href="{{ '/figures/figure16.FourClass_map_0912.png' | relative_url }}" target="_blank" rel="noopener">
+      <img src="{{ '/figures/figure16.FourClass_map_0912.png' | relative_url }}" alt="2026년 9월 12일 과거·현재 채수지점 기준 대표 범위 구분 지도" loading="lazy" style="width:100%; height:auto; display:block;">
+    </a>
+  </div>
+  <figcaption>
+    <strong>그림 16. 날짜별 과거·현재 채수지점 기준 대표 범위의 네 가지 구분 지도.</strong>
+    노란 원은 현재 채수지점, 흰 삼각형은 과거 채수지점이며, 회색은 추정 Chl-a가 음수인 결측 픽셀이다.
+    위의 6개 지도는 현재 채수지점 기준 픽셀의 국지적 일관성 기준을 충족한 날짜이며, 아래의 5월 18일과 9월 12일(†)은 미충족일이다(표 5).
+  </figcaption>
+</figure>
+
+5월 18일과 9월 12일에는 두 지점의 기준 농도 차이가 각각 26.23 mg/m³와 31.42 mg/m³로 허용차이의 두 배(10 mg/m³)를 넘어, 두 지점 모두에서 대표되는 수면이 없었다. 두 날짜를 포함한 8개 날짜에서 공통 사각지대는 유효 수면의 20.81~68.12%(평균 49.95%)였으며, 과거 지점에서만 대표되는 수면(평균 13.86%)이 현재 지점에서만 대표되는 수면(평균 8.85%)보다 넓었다. 다만 두 날짜는 현재 채수지점 기준 픽셀의 국지적 일관성 기준을 충족하지 못한 날로(표 5), 현재 지점의 기준 농도가 주변 수면과 크게 달랐던 영향이 함께 반영되었을 수 있다.
+
+<div class="report-table-wrap">
+<table class="report-table" id="table-four-class">
+  <caption>표 11. 날짜별 과거·현재 채수지점 기준 대표 범위의 네 가지 구분</caption>
+  <thead>
+    <tr>
+      <th scope="col" rowspan="2">촬영 날짜</th>
+      <th scope="colgroup" colspan="2">두 지점 모두 대표</th>
+      <th scope="colgroup" colspan="2">현재 지점만 대표</th>
+      <th scope="colgroup" colspan="2">과거 지점만 대표</th>
+      <th scope="colgroup" colspan="2">공통 사각지대</th>
+    </tr>
+    <tr>
+      <th scope="col">면적<br><span style="white-space:nowrap">(km²)</span></th>
+      <th scope="col">비율<br><span style="white-space:nowrap">(%)</span></th>
+      <th scope="col">면적<br><span style="white-space:nowrap">(km²)</span></th>
+      <th scope="col">비율<br><span style="white-space:nowrap">(%)</span></th>
+      <th scope="col">면적<br><span style="white-space:nowrap">(km²)</span></th>
+      <th scope="col">비율<br><span style="white-space:nowrap">(%)</span></th>
+      <th scope="col">면적<br><span style="white-space:nowrap">(km²)</span></th>
+      <th scope="col">비율<br><span style="white-space:nowrap">(%)</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="white-space:nowrap">2026-05-08</td><td>8.875</td><td>78.60</td><td>0.022</td><td>0.19</td><td>0.045</td><td>0.40</td><td>2.350</td><td>20.81</td></tr>
+    <tr><td style="white-space:nowrap">2026-05-15</td><td>3.392</td><td>31.64</td><td>1.705</td><td>15.91</td><td>1.506</td><td>14.05</td><td>4.117</td><td>38.40</td></tr>
+    <tr style="background:#f4f4f4"><td style="white-space:nowrap">2026-05-18†</td><td>0.000</td><td>0.00</td><td>1.588</td><td>13.86</td><td>2.066</td><td>18.03</td><td>7.807</td><td>68.12</td></tr>
+    <tr><td style="white-space:nowrap">2026-06-12</td><td>3.555</td><td>27.12</td><td>0.756</td><td>5.77</td><td>1.839</td><td>14.03</td><td>6.956</td><td>53.07</td></tr>
+    <tr><td style="white-space:nowrap">2026-08-01</td><td>2.177</td><td>17.36</td><td>2.053</td><td>16.37</td><td>2.450</td><td>19.54</td><td>5.858</td><td>46.73</td></tr>
+    <tr><td style="white-space:nowrap">2026-08-06</td><td>3.477</td><td>31.35</td><td>0.532</td><td>4.79</td><td>0.597</td><td>5.39</td><td>6.484</td><td>58.47</td></tr>
+    <tr style="background:#f4f4f4"><td style="white-space:nowrap">2026-09-12†</td><td>0.000</td><td>0.00</td><td>1.012</td><td>8.19</td><td>3.938</td><td>31.87</td><td>7.408</td><td>59.94</td></tr>
+    <tr><td style="white-space:nowrap">2026-09-30</td><td>4.241</td><td>32.66</td><td>0.745</td><td>5.73</td><td>0.981</td><td>7.56</td><td>7.020</td><td>54.05</td></tr>
+    <tr style="background:#edf3ec"><th scope="row">6개 날짜 평균</th><td>4.286</td><td>36.46</td><td>0.969</td><td>8.13</td><td>1.236</td><td>10.16</td><td>5.464</td><td>45.26</td></tr>
+    <tr style="background:#edf3ec"><th scope="row">6개 날짜 범위</th><td>2.177~<br>8.875</td><td>17.36~<br>78.60</td><td>0.022~<br>2.053</td><td>0.19~<br>16.37</td><td>0.045~<br>2.450</td><td>0.40~<br>19.54</td><td>2.350~<br>7.020</td><td>20.81~<br>58.47</td></tr>
+    <tr style="background:#edf3ec"><th scope="row">8개 날짜 평균</th><td>3.215</td><td>27.34</td><td>1.052</td><td>8.85</td><td>1.678</td><td>13.86</td><td>6.000</td><td>49.95</td></tr>
+    <tr style="background:#edf3ec"><th scope="row">8개 날짜 범위</th><td>0.000~<br>8.875</td><td>0.00~<br>78.60</td><td>0.022~<br>2.053</td><td>0.19~<br>16.37</td><td>0.045~<br>3.938</td><td>0.40~<br>31.87</td><td>2.350~<br>7.807</td><td>20.81~<br>68.12</td></tr>
+  </tbody>
+</table>
+</div>
+
+주: 각 지점의 대표 여부는 기준 픽셀과의 절대편차가 5 mg/m³ 이하인지로 판정하였으며, 비율의 분모는 날짜별 유효 수면 면적이다(표 5). 공통 사각지대는 두 지점 모두에서 절대편차가 5 mg/m³를 넘는 유효 수면이며, 구름이나 음수 추정으로 평가하지 못한 수면은 포함하지 않는다. 현재 지점만 대표 비율에서 과거 지점만 대표 비율을 뺀 값은 표 10의 대표비율 차이와 같다. 평균은 날짜별 값의 산술평균이다. † 현재 채수지점 기준 픽셀의 국지적 일관성 기준 미충족일(표 5).
 
 ## 7. 토의 {#discussion}
 ### 7.1 Sentinel-2 NDCI 기반 클로로필-a 추정의 유효성과 저농도·영상 교란 한계
