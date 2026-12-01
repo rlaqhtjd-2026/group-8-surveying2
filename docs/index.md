@@ -1137,7 +1137,6 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
   </figcaption>
 </figure>
 
-### 부록 · 재현성 및 연구 기여 {#reproduce}
 
 ### 부록 A. 보조 그림 {#appendix-figures}
 
@@ -1156,6 +1155,7 @@ L(t)의 절댓값이 5 mg/m³ 이하이면 국지적 일관성 기준을 충족�
   </figcaption>
 </figure>
 
+### 부록 · 재현성 및 연구 기여 {#reproduce}
 #### 직접 실행하기
 
 [Colab에서 합성자료 노트북 열기](https://colab.research.google.com/github/{{ site.github.owner_name }}/{{ site.github.repository_name }}/blob/main/02_개인분석/01_demo_analysis.ipynb)
