@@ -54,46 +54,6 @@
     .sidebar .talk-nav { display: none; }
   }
 </style>
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-  const nav = document.querySelector('.sidebar nav');
-  const article = document.querySelector('#report article');
-  if (!nav || !article) return;
-
-  const shortLabels = {
-    '5.3': '5.3 목적 1: NDCI와 현장 농도',
-    '5.4': '5.4 목적 2: 현재 지점 대표 범위',
-    '5.5': '5.5 목적 3: 과거·현재 지점 비교'
-  };
-
-  [['4', 'materials'], ['5', 'method']].forEach(function (item) {
-    const chapter = item[0];
-    const parentLink = nav.querySelector('a[href="#' + item[1] + '"]');
-    if (!parentLink || nav.querySelector('[data-chapter="' + chapter + '"]')) return;
-
-    const group = document.createElement('div');
-    group.className = 'report-subnav';
-    group.dataset.chapter = chapter;
-
-    article.querySelectorAll('h3').forEach(function (heading) {
-      const title = heading.textContent.trim().replace(/\s+/g, ' ');
-      const match = title.match(/^([45])\.(\d+)(?:\s|$)/);
-      if (!match || match[1] !== chapter) return;
-
-      const number = match[1] + '.' + match[2];
-      if (!heading.id) heading.id = 'section-' + number.replace('.', '-');
-
-      const link = document.createElement('a');
-      link.href = '#' + encodeURIComponent(heading.id);
-      link.textContent = shortLabels[number] || title;
-      link.title = title;
-      group.appendChild(link);
-    });
-
-    if (group.childElementCount) parentLink.after(group);
-  });
-});
-</script>
 </head>
 <body>
 <a class="skip" href="#report">본문으로 이동</a>
